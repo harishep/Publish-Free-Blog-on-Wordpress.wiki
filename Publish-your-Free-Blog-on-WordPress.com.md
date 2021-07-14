@@ -1,1 +1,4 @@
-Guidelines for publishing a free blog on wordpress.com
+# Guidelines for publishing a free blog on wordpress.com
+
+1. Open your browse and type wordress.com or simply click [here](https://www.google.co.in/search?q=www.wordpress.com&sxsrf=ALeKk021GoZXt_MLpvTW0euVuF9D19RtgQ%3A1626183435893&ei=C5ftYPL5NYyR4-EP1KmX4AY&oq=www.wordpress.com&gs_lcp=Cgdnd3Mtd2l6EAEYADICCAAyAggAMgIIADICCAAyAggAMgIIADICCAAyAggAMgIIADICCAA6BwgAEEcQsAM6BwgAELADEEM6BAgjECc6BQgAELEDOggIABCxAxCDAToHCCMQ6gIQJzoHCC4Q6gIQJzoECAAQQzoFCAAQkQI6BwgAELEDEEM6CggAELEDEIMBEAo6BQgAEMkDOgQIABAKSgQIQRgAULSOqwFYp_nLA2C0jswDaAJwAngEgAGqBogBzCSSAQowLjE4LjUuNi0xmAEAoAEBqgEHZ3dzLXdperABCsgBCsABAQ&sclient=gws-wiz)
+
