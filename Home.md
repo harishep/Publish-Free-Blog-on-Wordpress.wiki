@@ -1,9 +1,10 @@
- # How to Publish your Free Blog on Wordpress.com
+ Below guidelines for Publishing your Free Blog on Wordpress.com
 
-## Table of Content
-1. [Wordpress Account](Wordpress-Account)
+On your browser type wordpress.com or click [Wordpress](https://wordpress.com/)
 
 
 ## 1. Wordpress Account
 ****Open Chrome and type wordpress.com or click wordpress.com****
-Can you please 
+
+Can you type
+
