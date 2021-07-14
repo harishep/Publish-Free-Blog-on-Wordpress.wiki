@@ -5,4 +5,5 @@
 
 
 ## 1. Wordpress Account
-Open Chrome and type wordpress.com or click wordpress.com
+****Open Chrome and type wordpress.com or click wordpress.com****
+Can you please 
