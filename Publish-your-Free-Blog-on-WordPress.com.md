@@ -1,4 +1,9 @@
 # Guidelines for publishing a free blog on wordpress.com
 
-1. Open your browse and type wordress.com or simply click [here](https://www.google.co.in/search?q=www.wordpress.com&sxsrf=ALeKk021GoZXt_MLpvTW0euVuF9D19RtgQ%3A1626183435893&ei=C5ftYPL5NYyR4-EP1KmX4AY&oq=www.wordpress.com&gs_lcp=Cgdnd3Mtd2l6EAEYADICCAAyAggAMgIIADICCAAyAggAMgIIADICCAAyAggAMgIIADICCAA6BwgAEEcQsAM6BwgAELADEEM6BAgjECc6BQgAELEDOggIABCxAxCDAToHCCMQ6gIQJzoHCC4Q6gIQJzoECAAQQzoFCAAQkQI6BwgAELEDEEM6CggAELEDEIMBEAo6BQgAEMkDOgQIABAKSgQIQRgAULSOqwFYp_nLA2C0jswDaAJwAngEgAGqBogBzCSSAQowLjE4LjUuNi0xmAEAoAEBqgEHZ3dzLXdperABCsgBCsABAQ&sclient=gws-wiz)
+## 1. Open your browser window and type wordress.com or simply click [here](https://www.google.co.in/search?q=www.wordpress.com&sxsrf=ALeKk021GoZXt_MLpvTW0euVuF9D19RtgQ%3A1626183435893&ei=C5ftYPL5NYyR4-EP1KmX4AY&oq=www.wordpress.com&gs_lcp=Cgdnd3Mtd2l6EAEYADICCAAyAggAMgIIADICCAAyAggAMgIIADICCAAyAggAMgIIADICCAA6BwgAEEcQsAM6BwgAELADEEM6BAgjECc6BQgAELEDOggIABCxAxCDAToHCCMQ6gIQJzoHCC4Q6gIQJzoECAAQQzoFCAAQkQI6BwgAELEDEEM6CggAELEDEIMBEAo6BQgAEMkDOgQIABAKSgQIQRgAULSOqwFYp_nLA2C0jswDaAJwAngEgAGqBogBzCSSAQowLjE4LjUuNi0xmAEAoAEBqgEHZ3dzLXdperABCsgBCsABAQ&sclient=gws-wiz)
+The page appears as below:
+
+![Wordpress](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Type%20Wordpress.png)
+
+2. On clicking the above site you will land on below page:
 
