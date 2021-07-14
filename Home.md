@@ -6,6 +6,11 @@ On your browser type wordpress.com or click [Wordpress](https://wordpress.com/)
 
 
 
+
+
+
+
+
 ## 1. Wordpress Account
 ****Open Chrome and type wordpress.com or click wordpress.com****
 
