@@ -2,6 +2,8 @@
 
 On your browser type wordpress.com or click [Wordpress](https://wordpress.com/)
 
+![Wordpress ](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Type%20Wordpress.png)
+
 
 
 
