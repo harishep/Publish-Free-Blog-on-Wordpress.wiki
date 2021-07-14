@@ -11,3 +11,4 @@ The page appears as below:
 
 3. Press the button "Start your website" and the below page opens:
 
+![account page](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(87).png)
