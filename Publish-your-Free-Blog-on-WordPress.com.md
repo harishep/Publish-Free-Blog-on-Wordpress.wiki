@@ -1,0 +1,1 @@
+Guidelines for publishing a free blog on wordpress.com
