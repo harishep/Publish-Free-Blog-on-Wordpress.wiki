@@ -15,9 +15,10 @@ The page appears as below:
 
 4. Next it will ask a preferred domain name, you can provide a short and memorable name which will be your site name in wordpress.com
 
-
+![Domain Name](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(89).png)
 
 5. Now Wordpress will provide available options on your preferred name
+
 
 
 
