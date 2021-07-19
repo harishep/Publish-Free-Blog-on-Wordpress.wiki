@@ -5,11 +5,19 @@ The page appears as below:
 
 ![Wordpress](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Type%20Wordpress.png)
 
-2. On clicking the above site you will land on below page:
+2. On landing at below page, press the button "Start your website"  
 
 ![wordpress site](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(86).png)
 
-3. Press the button "Start your website" and the below page opens:
+3. Do create your account as asked on below page
+
+![Account Creation](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(88).png)
+
+4. Next it will ask a preferred domain name, you can provide a short and memorable name which will be your site name in wordpress.com
+
+
+
+5. Now Wordpress will provide available options on your preferred name
 
 
 
