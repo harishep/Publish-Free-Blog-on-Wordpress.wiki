@@ -19,13 +19,13 @@ The page appears as below:
 
 5. Now Wordpress will provide available options on your preferred name
 
+![Options on Domain](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(90).png)
 
-
-6. 
+6. The page opens with different plan, choose the free plan
 
 ![Choose plan](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(91).png)
 
-
+7. 
 
 
 
