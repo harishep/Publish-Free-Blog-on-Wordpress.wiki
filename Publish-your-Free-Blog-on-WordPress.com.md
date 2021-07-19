@@ -21,6 +21,10 @@ The page appears as below:
 
 
 
+6. 
+
+![Choose plan](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(91).png)
+
 
 
 
