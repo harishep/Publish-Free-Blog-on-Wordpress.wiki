@@ -4,7 +4,7 @@
 
 A. [Create a Free Wordpress Site](#Create-a-Free-Wordpress-Site)
 
-B. [Launch your website](#Launch-your-website)
+B. [Launch your Website](#Launch-your-Website)
 
 C. [Publish your First Blog](#Publish-your-First-Blog)
 
