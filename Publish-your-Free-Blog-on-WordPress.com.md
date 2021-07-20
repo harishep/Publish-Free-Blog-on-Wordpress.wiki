@@ -25,11 +25,11 @@ The page appears as below:
 
 ![Choose plan](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(91).png)
 
-7. 
+7. Your site's Home Page opens with site Set Up menu prompting to click "Name your site"
 
+![Set up page](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(95).png)
 
-
-
+8. 
 
 
 
