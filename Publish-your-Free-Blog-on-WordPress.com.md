@@ -13,15 +13,15 @@ The page appears as below:
 
 ![Account Creation](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(88).png)
 
-4. Next it will ask a preferred domain name, you can provide a short and memorable name which will be your site name in wordpress.com
+4. New page will ask for ask a preferred domain name, do provide a short and memorable name as this will be your custom site name in wordpress.com
 
 ![Domain Name](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(89).png)
 
-5. Now Wordpress will provide available options on your preferred name
+5. Wordpress provides available options as per your preferred name, select the option having free button
 
 ![Options on Domain](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(90).png)
 
-6. The page opens with different plan, choose the free plan
+6. The page will prompt to choose a plan, opt for the link "start with a free site"
 
 ![Choose plan](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(91).png)
 
