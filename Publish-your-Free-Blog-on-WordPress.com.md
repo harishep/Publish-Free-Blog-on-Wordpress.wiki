@@ -16,7 +16,7 @@ The page appears as below:
 
 ![Wordpress](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Type%20Wordpress.png)
 
-2. On landing at below page, press the button "Start your website"  
+2. On entering the above, you land at below page and press the button "Start your website"  
 
 ![wordpress site](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(86).png)
 
