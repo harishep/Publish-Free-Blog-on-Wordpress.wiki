@@ -41,23 +41,24 @@ The page appears as below:
 
 ![Learn WP](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(102).png)
 
-11. On returning you see the prompt Edit the Site Menu, press View Tutorial 
+11. On returning you see the prompt "Edit the Site Menu", press "View Tutorial"
 
 ![Edit Site Menu](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(130).png)
 
 
-12. 
+12. Learn the Tutorial and practice to build your suitable menu; Return to Dashboard on saving
 
 
 ![Menu Tutorial](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(131).png)
 
-13.
+
+13. On your site dashboard you can confirm your email and then press "Launch your Site".
+
+
+![Launch site](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(134).png)
+
+14. Next return to your dashboard, go to the tool bar "Quick Links" under the "Site Set Up", here you can enter on "Write Blog Post"
+
 
 ![Blog Post](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(138).png)
-
-
-14.
-
-
-
 
