@@ -46,6 +46,11 @@ The page appears as below:
 ![Edit Site Menu](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(130).png)
 
 
+12. 
+
+
+![Menu Tutorial](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(131).png)
+
 
 
 
