@@ -29,13 +29,12 @@ The page appears as below:
 
 ![Set up page](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(95).png)
 
-8. The "General Setting" page will open, do provide Site Title, Tagline and an Icon (if you have one). This will be displayed on your home page.
+8. The "General Setting" page will open, do provide Site Title, Tagline and an Icon ( this will be displayed on your home page). Next do press "save settings" 
 
-![General Settings](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(96).png)9. 
+![General Settings](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(96).png)
 
-9. Further you need to press save
+9. Now the new page prompts to Update your Homepage, so press "Edit Homepage"
 
-![Save & Return](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(98).png)
+![Update Homepage](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(100).png)
 
-10. 
-
+10.
