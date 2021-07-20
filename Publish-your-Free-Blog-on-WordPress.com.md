@@ -35,7 +35,7 @@ The page appears as below:
 
 9. Further you need to press save
 
+![Save & Return](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(98).png)
 
-
-
+10. 
 
