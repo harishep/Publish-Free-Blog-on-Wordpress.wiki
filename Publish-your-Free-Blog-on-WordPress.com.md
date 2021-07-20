@@ -29,7 +29,13 @@ The page appears as below:
 
 ![Set up page](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(95).png)
 
-8. 
+8. The "General Setting" page will open, do provide Site Title, Tagline and an Icon (if you have one). This will be displayed on your home page.
+
+![General Settings](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(96).png)9. 
+
+9. Further you need to press save
+
+
 
 
 
