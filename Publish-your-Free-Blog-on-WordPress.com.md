@@ -51,6 +51,13 @@ The page appears as below:
 
 ![Menu Tutorial](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(131).png)
 
+13.
+
+![Blog Post](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(138).png)
+
+
+14.
+
 
 
 
