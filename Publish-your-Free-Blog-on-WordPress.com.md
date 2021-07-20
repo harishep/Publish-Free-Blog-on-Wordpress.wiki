@@ -4,9 +4,9 @@
 
 A. [Create a Free Wordpress Site](#Create-a-Free-Wordpress-Site)
 
-B. [Launch your website](Launch-your-website)
+B. [Launch your website](#Launch-your-website)
 
-C. [Publish your First Blog](Publish-your-First-Blog)
+C. [Publish your First Blog](#Publish-your-First-Blog)
 
 
 ## Create a Free Wordpress Site
@@ -38,48 +38,49 @@ The page appears as below:
 
 ## Launch your website 
 
-7. Wordpress has created your site, it opens the dashboard. You are at "My Home Page". On the right a tool bar "Site setup" is seen, now you can enter at the prompt "Name your site"
+1. Wordpress has created your free site, below is your dashboard. You are at "My Home Page", and on the right end you can see tool bar "Site setup".  You can enter at the prompt "Name your site"
 
 ![Set up page](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(95).png)
 
-8. The "General Setting" page will open, do provide Site Title, Tagline and an Icon ( this will be displayed on your home page). Next do press "save settings" 
+2. The "General Setting" page will open, do provide Site Title, Tagline and an Icon ( this will be displayed on your home page). Next do press "save settings" 
 
 ![General Settings](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(96).png)
 
-9. Now the new page prompts to Update your Site Homepage, so press "Edit Homepage"
+3. Now the new page prompts to "Update your Homepage", which is your website's home page. Do press "Edit Homepage"
 
 ![Update Homepage](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(100).png)
 
-10. Here you can learn the Wordpress fundamentals by pressing "Start Tour". Apply on the site home page and do press "update" visible on tool bar on the right corner. Return to Dash Board by pressing on the top left corner.
+4. Learn the Wordpress fundamentals by pressing "Start Tour". On learning tutorial you can apply to build your site's home page and then press "update" visible on tool bar on the right corner. Next return to Dash Board by pressing on the top left corner.
 
 ![Learn WP](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(102).png)
 
-11. On returning you see the prompt "Edit the Site Menu", press "View Tutorial"
+5. On returning you see the prompt "Edit the Site Menu", press "View Tutorial"
 
 ![Edit Site Menu](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(130).png)
 
 
-12. Learn the Tutorial and practice to build your suitable menu; Return to Dashboard on saving
+6. Learn the Tutorial and practice to build your custom menu; On saving you can return to Dashboard by pressing Block Editor Sidebar (left top corner)
 
 
 ![Menu Tutorial](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(131).png)
 
 
-13. On your site dashboard you can confirm your email and then press "Launch your Site".
+7. On your dashboard you can confirm your email and then press "Launch your Site". You can also press "view site" on the right.
 
 
 ![Launch site](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(134).png)
 
-## C. Publish your First Blog
 
-14. Next return to your dashboard, go to the tool bar "Quick Links" under the "Site Set Up", here you can press "Write Blog Post"
+## Publish your First Blog
+
+1. Return to your dashboard by pressing Block Editor Sidebar( top left corner), go to the tool bar "Quick Links" under the "Site Set Up", here you can enter "Write Blog Post"
 
 
 ![Blog Post](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(138).png)
 
 
-15. Here you can type your title for your blog and start writing the blog, you can press "Publish" button on the tool bar above. 
+2. Type your title for your blog and start drafting the blog, you can press "Save" and then review by pressing "Preview" and if ready with final draft you can go press "Publish" 
 
 ![Title for Blog](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(139).png)
 
-16. You have created your first blog on free wordpress site.
+16. Wordpress has created your first blog, go to dashboard and press "view site" on the right.
