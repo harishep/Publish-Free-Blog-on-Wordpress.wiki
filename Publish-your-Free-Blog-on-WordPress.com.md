@@ -39,9 +39,11 @@ The page appears as below:
 
 10. The page opens with a dialogue box "Start the Tour", to learn about fundamentals of WP editor. Learn the tutorial
 
-![Learning WP](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(100).png)
+
 
 11.
+
+![Edit Site Menu](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(130).png)
 
 
 
