@@ -57,8 +57,14 @@ The page appears as below:
 
 ![Launch site](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(134).png)
 
-14. Next return to your dashboard, go to the tool bar "Quick Links" under the "Site Set Up", here you can enter on "Write Blog Post"
+14. Next return to your dashboard, go to the tool bar "Quick Links" under the "Site Set Up", here you can press "Write Blog Post"
 
 
 ![Blog Post](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(138).png)
 
+
+15. Here you can type your title for your blog and start writing the blog, you can press "Publish" button on the tool bar above. 
+
+![Title for Blog](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(139).png)
+
+16. You have created your first blog on free wordpress site.
