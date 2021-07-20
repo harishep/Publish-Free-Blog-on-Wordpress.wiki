@@ -24,7 +24,7 @@ The page appears as below:
 
 ![Account Creation](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(88).png)
 
-### 4. New page will ask for ask a preferred domain name, do provide a short and memorable name as this will be your site name in wordpress.com
+### 4. New page will ask for a preferred domain name, do provide a short and memorable name as this will be your site name in wordpress.com
 
 ![Domain Name](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(89).png)
 
