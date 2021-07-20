@@ -13,7 +13,7 @@ The page appears as below:
 
 ![Account Creation](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(88).png)
 
-4. New page will ask for ask a preferred domain name, do provide a short and memorable name as this will be your custom site name in wordpress.com
+4. New page will ask for ask a preferred domain name, do provide a short and memorable name as this will be your site name in wordpress.com
 
 ![Domain Name](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(89).png)
 
@@ -33,15 +33,15 @@ The page appears as below:
 
 ![General Settings](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(96).png)
 
-9. Now the new page prompts to Update your Homepage, so press "Edit Homepage"
+9. Now the new page prompts to Update your Site Homepage, so press "Edit Homepage"
 
 ![Update Homepage](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(100).png)
 
-10. The page opens with a dialogue box "Start the Tour", to learn about fundamentals of WP editor. Learn the tutorial
+10. Here you can learn the Wordpress fundamentals by pressing "Start Tour". Apply on the site home page and do press "update" visible on tool bar on the right corner. Return to Dash Board by pressing on the top left corner.
 
+![Learn WP](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(102).png)
 
-
-11.
+11. On returning you see the prompt Edit the Site Menu, press View Tutorial 
 
 ![Edit Site Menu](https://github.com/harishep/Publish-Free-Blog-on-Wordpress/blob/main/Screenshot%20(130).png)
 
